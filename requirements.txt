@@ -3,3 +3,6 @@ fastapi[all]==0.111.1
 numpy
 pillow
 uvicorn
+joblib
+numpy
+pandas

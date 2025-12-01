@@ -1,4 +1,5 @@
 import joblib
+import os
 
 def predict_data(X):
     """
@@ -8,6 +9,10 @@ def predict_data(X):
     Returns:
         y_pred (numpy.ndarray): Predicted class labels.
     """
-    model = joblib.load("../model/digits_model.pkl")
+    model_path = os.path.join("model", "digits_model.pkl")
+    if os.path.exists(model_path):
+        model = joblib.load(model_path)
+    else:
+        model = joblib.load("../model/digits_model.pkl")
     y_pred = model.predict(X)
     return y_pred

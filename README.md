@@ -1,8 +1,45 @@
+# Setup virtual environment
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+# Install requirements
+
+```bash
+pip install -r requirements.txt
+pip install -e .
+```
+
+# Setup the model
+python3 -m src.train
+
 ## Running API endpoint
 
 ```bash
 uvicorn main:app --reload
 ```
+
+## Make files
+
+```bash
+make all
+```
+
+## Build and run docker
+
+Open docker in the background and run
+
+```bash
+docker build -t digit-predictor:v1 .
+```
+
+```bash
+docker run -p 8000:8000 digit-predictor:v1
+```
+
+
 
 ## FastAPI Response
 

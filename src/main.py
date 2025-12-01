@@ -1,7 +1,7 @@
 from fastapi import FastAPI, status, HTTPException, File, UploadFile
 from pydantic import BaseModel
-from predict import predict_data
-from accuracy import get_model_accuracy
+from src.predict import predict_data
+from src.accuracy import get_model_accuracy
 import io
 from PIL import Image
 import numpy as np
