@@ -1,6 +1,6 @@
 # Digit Predictor (API and Docker Lab)
 
-This project demonstrates a complete MLOps workflow for a machine learning application. It serves a Random Forest model via FastAPI to predict handwritten digits (MNIST dataset).
+This project demonstrates a MLOps workflow for a machine learning application. It serves a Random Forest model via FastAPI to predict handwritten digits (MNIST dataset).
 
 The project features a containerized pipeline that separates model training from model serving, orchestrated via a Makefile.
 
@@ -10,13 +10,13 @@ The project features a containerized pipeline that separates model training from
 - **Dockerized Training**: The model is trained inside a disposable Docker container to ensure reproducibility
 - **Dockerized Serving**: The API runs in a lightweight, production-ready container
 - **Automation**: A Makefile orchestrates the entire lifecycle (Stop → Train → Build → Run)
-- **Volume Mapping**: Automatically saves trained artifacts (.pkl and metrics) from the container back to the host machine
+- **Volume Mapping**: Automatically saves trained artifacts (.pkl) from the container back to the host machine
 
 ## Project Structure
 
 ```
 ├── assets/               # Sample images for testing
-├── model/                # Stores trained .pkl models and metrics.json
+├── model/                # Stores trained .pkl models
 ├── src/                  # Source code
 ├── dockerfile            # Multi-stage config or Serving config
 ├── dockerfile.train      # Config specifically for the Trainer
