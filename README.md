@@ -56,7 +56,7 @@ This step runs the training script inside a container and saves the model to you
 
 ```bash
 # Build the training image
-docker build -f Dockerfile.train -t digit-trainer:v1 .
+docker build -f dockerfile.train -t digit-trainer:v1 .
 
 # Run training (maps local model folder to container)
 # Windows (Command Prompt):
