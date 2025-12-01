@@ -1,4 +1,4 @@
-# Digit Predictor API (MLOps Docker Lab)
+# Digit Predictor (API and Docker Lab)
 
 This project demonstrates a complete MLOps workflow for a machine learning application. It serves a Random Forest model via FastAPI to predict handwritten digits (MNIST dataset).
 
